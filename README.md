@@ -85,6 +85,7 @@ Add mathematically calibrated noise so aggregate analysis works but individuals 
 
 - [Presidio Image Redactor](https://microsoft.github.io/presidio/image-redactor/) - Redacts PII text inside images and DICOM medical images.
 - [PDF Redact Tools](https://github.com/firstlookmedia/pdf-redact-tools) - Convert documents to images and back to safely redact PDFs (archived but instructive on why "black box" redaction fails).
+- [pdf-pii-bates-cli](https://github.com/hanzili/pdf-pii-bates-cli) - Zero-dependency Node.js CLI for offline PII scanning (SSN, EIN, Luhn-verified cards, IBAN, phone, email, DOB) across plain text and PDF metadata/FlateDecode streams, with masked previews, SHA-256 custody manifests, and Bates numbering plans.
 - [ocrmypdf](https://github.com/ocrmypdf/OCRmyPDF) - OCR layer for scanned PDFs — commonly the first step in a document redaction pipeline.
 
 ## Research & Statistical Anonymization
