@@ -23,6 +23,7 @@ Anonymizing data is a daily need for developers and data engineers: refreshing t
 Detect and remove personally identifiable information from unstructured text.
 
 - [Microsoft Presidio](https://github.com/microsoft/presidio) - Open-source framework for PII detection and anonymization in text, images, and structured data. 50+ built-in recognizers (names, credit cards, SSNs, phone numbers), pluggable NER backends (spaCy, transformers), and a separate anonymizer module for masking, hashing, or encrypting findings.
+- [RAGbase Shield](https://github.com/ragbase/ragbase-shield) - Open-source (Apache-2.0) local reversible PII pseudonymization engine and Claude plugin (Python, Mac & Windows). Replaces names, companies, addresses, emails, phones, and IBANs with deterministic codes before LLM calls while preserving legal terminology, then restores real values locally.
 - [Philter](https://github.com/philterd/philter) - Self-hosted PII/PHI redaction engine with an API. Packaged and deployable, aimed at teams that want redaction without building a pipeline from library parts.
 - [scrubadub](https://github.com/LeapBeyond/scrubadub) - Python library for removing PII from free text using pluggable detectors.
 - [DataFog](https://github.com/DataFog/datafog-python) - Open-source PII detection and anonymization for text pipelines.
