@@ -86,6 +86,7 @@ Add mathematically calibrated noise so aggregate analysis works but individuals 
 - [Presidio Image Redactor](https://microsoft.github.io/presidio/image-redactor/) - Redacts PII text inside images and DICOM medical images.
 - [PDF Redact Tools](https://github.com/firstlookmedia/pdf-redact-tools) - Convert documents to images and back to safely redact PDFs (archived but instructive on why "black box" redaction fails).
 - [ocrmypdf](https://github.com/ocrmypdf/OCRmyPDF) - OCR layer for scanned PDFs — commonly the first step in a document redaction pipeline.
+- [Document Anonymizer](https://github.com/jesusfernandezgomez/anonimizador-documentos) - Offline Windows app that finds and hides personal data in PDF (including scans, via local OCR), Word, Excel and email files, mainly in Spanish, using tags, pseudonyms or black boxes.
 
 ## Research & Statistical Anonymization
 
