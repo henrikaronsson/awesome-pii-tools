@@ -83,6 +83,7 @@ Add mathematically calibrated noise so aggregate analysis works but individuals 
 
 ## Document, Image & Media Redaction
 
+- [ID Redactor](https://github.com/ebrahimvandi/id-redactor) - Offline Windows app that replaces personal details in US tax and financial PDFs, scans, and photos with consistent placeholders, then restores the real values in files an LLM returns.
 - [Presidio Image Redactor](https://microsoft.github.io/presidio/image-redactor/) - Redacts PII text inside images and DICOM medical images.
 - [PDF Redact Tools](https://github.com/firstlookmedia/pdf-redact-tools) - Convert documents to images and back to safely redact PDFs (archived but instructive on why "black box" redaction fails).
 - [ocrmypdf](https://github.com/ocrmypdf/OCRmyPDF) - OCR layer for scanned PDFs — commonly the first step in a document redaction pipeline.
