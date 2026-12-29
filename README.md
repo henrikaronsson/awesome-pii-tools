@@ -53,6 +53,7 @@ Generate realistic fake values to substitute for real ones.
 - [Faker.js](https://github.com/faker-js/faker) - Community-maintained fake data generator for JavaScript/TypeScript.
 - [kotlin-faker](https://github.com/serpro69/kotlin-faker) - Fake data generation for Kotlin and the JVM.
 - [Mimesis](https://github.com/lk-geimfari/mimesis) - High-performance fake data generator for Python with strong locale support and schema-based generation.
+- [Mock Jutsu](https://github.com/altansayan/mock-jutsu-api) - Test data generator for financial and identity fields with checksum-valid IBANs, card numbers, TCKN, and ISINs, available as a CLI, Python SDK, Java library, REST API, and JMeter plugin.
 
 ## Synthetic Data
 
