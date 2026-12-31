@@ -29,6 +29,7 @@ Detect and remove personally identifiable information from unstructured text.
 - [GLiNER](https://github.com/urchade/GLiNER) - Zero-shot named entity recognition model widely used for PII detection; PII-specific fine-tunes cover 55+ entity types and can serve as a Presidio backend.
 - [StarPII](https://huggingface.co/bigcode/starpii) - NER model trained to detect PII in source code — names, emails, keys, and secrets in repositories.
 - [newmean-pii](https://github.com/newmean-ai/pii) - Detects and masks PII on the device (browser via WebAssembly, Python, iOS, Android, Flutter) with small multilingual models (2.6–15.5 MB, 54 languages), so the original text never leaves the device.
+- [ALPR Log Cleaner](https://github.com/nedwalsch/alpr-log-cleaner) - Cleans license plate reader search logs so police departments can publish them; keeps only common phrases and approved words instead of trying to detect names, and runs offline in plain Python.
 
 ## Database Anonymization
 
