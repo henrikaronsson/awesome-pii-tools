@@ -41,6 +41,7 @@ Anonymize entire databases or dumps — the classic "prod data in the test envir
 - [pganonymize](https://github.com/rheinwerk-verlag/pganonymize) - Command-line tool for anonymizing PostgreSQL databases using a YAML schema definition.
 - [pg-anonymizer](https://github.com/rap2hpoutre/pg-anonymizer) - Node.js CLI that dumps an anonymized PostgreSQL database in one command.
 - [Anonimatron](https://github.com/realrolfje/anonimatron) - Java-based, GDPR-oriented database anonymizer producing consistent pseudonyms across runs, so relations between tables stay intact.
+- [JoinMask](https://github.com/Aneeshg-del/joinmask) - Browser-based masking for related CSV exports using consistent pseudonyms to preserve joins, with local-only processing and referential integrity checks.
 - [MySQL/MariaDB dynamic masking via ProxySQL](https://proxysql.com/documentation/data-masking/) - Pattern for masking sensitive columns at the proxy layer without touching the schema.
 
 ## Fake Data Generation
